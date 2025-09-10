@@ -1,0 +1,28 @@
+/* Background color of the Todo box */
+.card {
+  background-color: #f0f8ff; /* light blue */
+  border-radius: 12px;
+}
+
+/* Green Add button */
+button[type="submit"] {
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: darkgreen;
+}
+
+/* Alternate colors for list items */
+.list-group-item:nth-child(odd) {
+  background-color: #ffffff; /* white */
+}
+
+.list-group-item:nth-child(even) {
+  background-color: #e6f7ff; /* light sky blue */
+}
